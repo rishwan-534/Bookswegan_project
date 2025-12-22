@@ -3,11 +3,12 @@ pipeline {
 
     stages {
         stage('Checkout') {
-            steps {
-                // Checkout code from Git
-                git 'https://github.com/rishwan-534/Bookswegan_project.git'
+                steps {
+                    git branch: 'main',
+                        url: 'https://github.com/rishwan-534/Bookswegan_project.git'
+                }
             }
-        }
+        
 
         stage('Install Dependencies') {
             steps {
