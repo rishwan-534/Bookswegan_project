@@ -26,6 +26,33 @@ The framework is built using **Python and Selenium WebDriver**, implementing the
 ---
 
 ## 📂 Project Directory Structure
+```text
+test_automation_framework/
+├── config/                 # Configuration files (URL, Browser, Timeouts)
+│   ├── config.yaml
+│   └── test_urls.yaml
+├── pages/                  # Page Object Classes (Locators & Actions)
+│   ├── base_page.py        # Parent class (Common Selenium Wrappers)
+│   ├── login_page.py
+│   ├── home_page.py
+│   └── search_page.py
+├── tests/                  # Test Scripts (Pytest)
+│   ├── conftest.py         # Global Fixtures & Hooks
+│   ├── base_test.py
+│   ├── test_login.py
+│   └── test_functional_suite.py
+├── test_data/              # External Data Sources
+│   └── login_data.xlsx     # Excel file for Data-Driven Testing
+├── utils/                  # Utility Scripts
+│   ├── driver_manager.py   # Browser Driver setup
+│   ├── excel_reader.py     # Excel Parsing logic
+│   └── logger.py           # Logging configuration
+├── reports/                # Test Results
+│   ├── logs/               # Execution log files
+│   └── allure-results/     # Raw Allure JSON/XML data
+├── requirements.txt        # Project Dependencies
+├── pytest.ini              # Pytest Configuration (Markers, CLI args)
+└── Jenkinsfile             # CI/CD Pipeline Script
 
 
 
