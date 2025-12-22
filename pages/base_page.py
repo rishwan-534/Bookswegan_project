@@ -31,7 +31,6 @@ class BasePage:
         element.clear()
         element.send_keys(text)
 
-    # --- ADD THIS METHOD BELOW ---
     def get_title(self):
         log.info(f"Getting page title: {self.driver.title}")
         return self.driver.title
