@@ -270,3 +270,111 @@ Symbols not available. Dumping unresolved backtrace:
 2025-12-22 11:04:44 - INFO - Entering text '15ma@1456' into ('id', 'ctl00_phBody_SignIn_txtPassword')
 2025-12-22 11:04:44 - INFO - Clicking element: ('id', 'ctl00_phBody_SignIn_btnLogin')
 2025-12-22 11:05:17 - INFO - Getting page title: Online BookStore India, Buy Books Online, Buy Book Online India - Bookswagon.com
+2025-12-22 14:40:14 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 14:40:45 - INFO - Getting page title: Online BookStore India, Buy Books Online, Buy Book Online India - Bookswagon.com
+2025-12-22 14:41:38 - INFO - Opening URL: https://qa.bookswagon.com/login
+2025-12-22 14:47:00 - INFO - Opening URL: https://qa.bookswagon.com/login
+2025-12-22 14:54:42 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 14:55:12 - INFO - Getting page title: Online BookStore India, Buy Books Online, Buy Book Online India - Bookswagon.com
+2025-12-22 15:23:48 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 15:24:10 - INFO - Entering text 'Harry Potter' into ('id', 'inputbar')
+2025-12-22 15:24:11 - INFO - Clicking element: ('id', 'btnTopSearch')
+2025-12-22 15:24:59 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 15:25:29 - INFO - Entering text 'Python Programming' into ('id', 'inputbar')
+2025-12-22 15:25:29 - INFO - Clicking element: ('id', 'btnTopSearch')
+2025-12-22 15:26:16 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 15:26:17 - INFO - Attempting login with user: 6383160487
+2025-12-22 15:26:17 - INFO - Entering text '6383160487' into ('id', 'ctl00_phBody_SignIn_txtEmail')
+2025-12-22 15:26:46 - INFO - Entering text '15ma@1456' into ('id', 'ctl00_phBody_SignIn_txtPassword')
+2025-12-22 15:26:46 - INFO - Clicking element: ('id', 'ctl00_phBody_SignIn_btnLogin')
+2025-12-22 15:27:25 - ERROR - Element not found: ('id', 'ctl00_phBody_SignIn_lblmsg'). Error: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x6712d3
+	0x671314
+	0x45e6dd
+	0x4a93a5
+	0x4a977b
+	0x4f0382
+	0x4cb534
+	0x4edb13
+	0x4cb2e6
+	0x49d321
+	0x49e1d4
+	0x8c5314
+	0x8c08cb
+	0x8dd1aa
+	0x68b1d8
+	0x6931dd
+	0x6795d8
+	0x679799
+	0x663b28
+	0x75b55d49
+	0x770dd5db
+	0x770dd561
+
+2025-12-22 15:27:33 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 15:28:02 - INFO - Clicking element: ('link text', 'Forgot Password?')
+2025-12-22 15:28:12 - ERROR - Element not found: ('link text', 'Forgot Password?'). Error: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x6712d3
+	0x671314
+	0x45e6dd
+	0x4a93a5
+	0x4a977b
+	0x4f0382
+	0x4cb534
+	0x4edb13
+	0x4cb2e6
+	0x49d321
+	0x49e1d4
+	0x8c5314
+	0x8c08cb
+	0x8dd1aa
+	0x68b1d8
+	0x6931dd
+	0x6795d8
+	0x679799
+	0x663b28
+	0x75b55d49
+	0x770dd5db
+	0x770dd561
+
+2025-12-22 15:28:20 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 15:28:20 - INFO - Entering text 'Steve Jobs' into ('id', 'inputbar')
+2025-12-22 15:28:51 - INFO - Clicking element: ('id', 'btnTopSearch')
+2025-12-22 15:29:30 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 15:29:31 - INFO - Entering text 'XyzAbc123Qwerty' into ('id', 'inputbar')
+2025-12-22 15:30:01 - INFO - Clicking element: ('id', 'btnTopSearch')
+2025-12-22 15:30:40 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 15:31:03 - INFO - Entering text 'Python' into ('id', 'inputbar')
+2025-12-22 15:31:03 - INFO - Clicking element: ('id', 'btnTopSearch')
+2025-12-22 15:31:51 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 15:31:58 - INFO - Entering text 'Wings of Fire' into ('id', 'inputbar')
+2025-12-22 15:31:58 - ERROR - Element not found: ('id', 'inputbar'). Error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.148)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x6712d3
+	0x671314
+	0x45e6dd
+	0x43ca8d
+	0x4d1ffb
+	0x4ed44c
+	0x4cb2e6
+	0x49d321
+	0x49e1d4
+	0x8c5314
+	0x8c08cb
+	0x8dd1aa
+	0x68b1d8
+	0x6931dd
+	0x6795d8
+	0x679799
+	0x663b28
+	0x75b55d49
+	0x770dd5db
+	0x770dd561
+

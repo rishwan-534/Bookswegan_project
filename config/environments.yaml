@@ -1,0 +1,14 @@
+qa:
+  base_url: "https://www.bookswagon.com"  # <--- Point to the REAL site for now
+  timeout: 20
+  api_url: "https://www.bookswagon.com"
+
+staging:
+  base_url: "https://www.bookswagon.com"
+  timeout: 10
+  api_url: "https://api.bookswagon.com"
+
+dev:
+  base_url: "https://www.bookswagon.com" # Point here too, or use "http://localhost" if you had a local app
+  timeout: 5
+  api_url: "http://localhost:3000"
