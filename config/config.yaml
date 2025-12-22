@@ -1,0 +1,6 @@
+
+browser: chrome
+headless: false  # Change to true for Jenkins/CI
+base_url: https://www.bookswagon.com/
+implicit_wait: 10
+explicit_wait: 10

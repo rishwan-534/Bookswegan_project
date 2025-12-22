@@ -1,0 +1,27 @@
+[32mINFO    [0m Bookswagon_Automation:base_page.py:13 Opening URL: https://www.bookswagon.com/login
+[32mINFO    [0m Bookswagon_Automation:base_page.py:25 Clicking element: ('link text', 'Forgot Password?')
+[31m[1mERROR   [0m Bookswagon_Automation:base_page.py:21 Element not found: ('link text', 'Forgot Password?'). Error: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x5512d3
+	0x551314
+	0x33e6dd
+	0x3893a5
+	0x38977b
+	0x3d0382
+	0x3ab534
+	0x3cdb13
+	0x3ab2e6
+	0x37d321
+	0x37e1d4
+	0x7a5314
+	0x7a08cb
+	0x7bd1aa
+	0x56b1d8
+	0x5731dd
+	0x5595d8
+	0x559799
+	0x543b28
+	0x75b55d49
+	0x770dd5db
+	0x770dd561

@@ -1,0 +1,260 @@
+2025-12-22 00:37:57 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 00:38:00 - INFO - Attempting login with user: your_real_email@gmail.com
+2025-12-22 00:38:00 - INFO - Entering text 'your_real_email@gmail.com' into ('id', 'ctl00_phBody_SignIn_txtEmail')
+2025-12-22 00:38:00 - INFO - Entering text 'your_real_password' into ('id', 'ctl00_phBody_SignIn_txtPassword')
+2025-12-22 00:38:01 - INFO - Clicking element: ('id', 'ctl00_phBody_SignIn_btnLogin')
+2025-12-22 00:39:33 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 00:39:35 - INFO - Attempting login with user: your_real_email@gmail.com
+2025-12-22 00:39:35 - INFO - Entering text 'your_real_email@gmail.com' into ('id', 'ctl00_phBody_SignIn_txtEmail')
+2025-12-22 00:39:36 - INFO - Entering text 'your_real_password' into ('id', 'ctl00_phBody_SignIn_txtPassword')
+2025-12-22 00:39:36 - INFO - Clicking element: ('id', 'ctl00_phBody_SignIn_btnLogin')
+2025-12-22 00:43:42 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 00:43:42 - INFO - Attempting login with user: your_real_email@gmail.com
+2025-12-22 00:43:42 - INFO - Entering text 'your_real_email@gmail.com' into ('id', 'ctl00_phBody_SignIn_txtEmail')
+2025-12-22 00:43:45 - INFO - Entering text 'your_real_password' into ('id', 'ctl00_phBody_SignIn_txtPassword')
+2025-12-22 00:43:45 - INFO - Clicking element: ('id', 'ctl00_phBody_SignIn_btnLogin')
+2025-12-22 00:47:36 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 00:47:36 - INFO - Attempting login with user: your_real_email@gmail.com
+2025-12-22 00:47:36 - INFO - Entering text 'your_real_email@gmail.com' into ('id', 'ctl00_phBody_SignIn_txtEmail')
+2025-12-22 00:47:39 - INFO - Entering text 'your_real_password' into ('id', 'ctl00_phBody_SignIn_txtPassword')
+2025-12-22 00:47:39 - INFO - Clicking element: ('id', 'ctl00_phBody_SignIn_btnLogin')
+2025-12-22 00:48:14 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 00:48:17 - INFO - Attempting login with user: 6383160487
+2025-12-22 00:48:17 - INFO - Entering text '6383160487' into ('id', 'ctl00_phBody_SignIn_txtEmail')
+2025-12-22 00:48:17 - INFO - Entering text '15ma@1456' into ('id', 'ctl00_phBody_SignIn_txtPassword')
+2025-12-22 00:48:17 - INFO - Clicking element: ('id', 'ctl00_phBody_SignIn_btnLogin')
+2025-12-22 00:52:48 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 00:52:51 - INFO - Attempting login with user: 6383160487
+2025-12-22 00:52:51 - INFO - Entering text '6383160487' into ('id', 'ctl00_phBody_SignIn_txtEmail')
+2025-12-22 00:52:51 - INFO - Entering text '15ma@1456' into ('id', 'ctl00_phBody_SignIn_txtPassword')
+2025-12-22 00:52:51 - INFO - Clicking element: ('id', 'ctl00_phBody_SignIn_btnLogin')
+2025-12-22 00:52:53 - INFO - Getting page title: Online BookStore India, Buy Books Online, Buy Book Online India - Bookswagon.com
+2025-12-22 00:56:58 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 00:57:03 - INFO - Attempting login with user: 6383160487
+2025-12-22 00:57:03 - INFO - Entering text '6383160487' into ('id', 'ctl00_phBody_SignIn_txtEmail')
+2025-12-22 00:57:03 - INFO - Entering text '15ma@1456' into ('id', 'ctl00_phBody_SignIn_txtPassword')
+2025-12-22 00:57:03 - INFO - Clicking element: ('id', 'ctl00_phBody_SignIn_btnLogin')
+2025-12-22 00:57:07 - INFO - Getting page title: Online BookStore India, Buy Books Online, Buy Book Online India - Bookswagon.com
+2025-12-22 01:07:14 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 01:07:19 - INFO - Attempting login with user: 6383160487
+2025-12-22 01:07:19 - INFO - Entering text '6383160487' into ('id', 'ctl00_phBody_SignIn_txtEmail')
+2025-12-22 01:07:19 - INFO - Entering text '15ma@1456' into ('id', 'ctl00_phBody_SignIn_txtPassword')
+2025-12-22 01:07:20 - INFO - Clicking element: ('id', 'ctl00_phBody_SignIn_btnLogin')
+2025-12-22 01:07:22 - INFO - Getting page title: Online BookStore India, Buy Books Online, Buy Book Online India - Bookswagon.com
+2025-12-22 01:09:39 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 01:09:44 - INFO - Attempting login with user: 6383160487
+2025-12-22 01:09:44 - INFO - Entering text '6383160487' into ('id', 'ctl00_phBody_SignIn_txtEmail')
+2025-12-22 01:09:44 - INFO - Entering text '15ma@1456' into ('id', 'ctl00_phBody_SignIn_txtPassword')
+2025-12-22 01:09:45 - INFO - Clicking element: ('id', 'ctl00_phBody_SignIn_btnLogin')
+2025-12-22 01:09:47 - INFO - Getting page title: Online BookStore India, Buy Books Online, Buy Book Online India - Bookswagon.com
+2025-12-22 01:26:25 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 01:26:28 - INFO - Attempting login with user: 6383160487
+2025-12-22 01:26:28 - INFO - Entering text '6383160487' into ('id', 'ctl00_phBody_SignIn_txtEmail')
+2025-12-22 01:26:28 - INFO - Entering text '15ma@1456' into ('id', 'ctl00_phBody_SignIn_txtPassword')
+2025-12-22 01:26:29 - INFO - Clicking element: ('id', 'ctl00_phBody_SignIn_btnLogin')
+2025-12-22 01:26:40 - ERROR - Element not found: ('id', 'ctl00_phBody_SignIn_lblmsg'). Error: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xb312d3
+	0xb31314
+	0x91e6dd
+	0x9693a5
+	0x96977b
+	0x9b0382
+	0x98b534
+	0x9adb13
+	0x98b2e6
+	0x95d321
+	0x95e1d4
+	0xd85314
+	0xd808cb
+	0xd9d1aa
+	0xb4b1d8
+	0xb531dd
+	0xb395d8
+	0xb39799
+	0xb23b28
+	0x75b55d49
+	0x770dd5db
+	0x770dd561
+
+2025-12-22 01:26:56 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 01:27:01 - INFO - Clicking element: ('link text', 'Forgot Password?')
+2025-12-22 01:27:11 - ERROR - Element not found: ('link text', 'Forgot Password?'). Error: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xb312d3
+	0xb31314
+	0x91e6dd
+	0x9693a5
+	0x96977b
+	0x9b0382
+	0x98b534
+	0x9adb13
+	0x98b2e6
+	0x95d321
+	0x95e1d4
+	0xd85314
+	0xd808cb
+	0xd9d1aa
+	0xb4b1d8
+	0xb531dd
+	0xb395d8
+	0xb39799
+	0xb23b28
+	0x75b55d49
+	0x770dd5db
+	0x770dd561
+
+2025-12-22 01:27:23 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 01:27:27 - INFO - Entering text 'Steve Jobs' into ('id', 'inputbar')
+2025-12-22 01:27:28 - INFO - Clicking element: ('id', 'btnTopSearch')
+2025-12-22 01:27:51 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 01:27:56 - INFO - Entering text 'XyzAbc123Qwerty' into ('id', 'inputbar')
+2025-12-22 01:27:58 - INFO - Clicking element: ('id', 'btnTopSearch')
+2025-12-22 01:28:09 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 01:28:16 - INFO - Entering text 'Python' into ('id', 'inputbar')
+2025-12-22 01:28:17 - INFO - Clicking element: ('id', 'btnTopSearch')
+2025-12-22 01:28:38 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 01:28:43 - INFO - Entering text 'Wings of Fire' into ('id', 'inputbar')
+2025-12-22 01:28:44 - INFO - Clicking element: ('id', 'btnTopSearch')
+2025-12-22 01:29:05 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 01:29:10 - INFO - Entering text 'Harry Potter' into ('id', 'inputbar')
+2025-12-22 01:29:10 - INFO - Clicking element: ('id', 'btnTopSearch')
+2025-12-22 01:29:32 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 01:29:36 - INFO - Clicking element: ('link text', 'Fiction')
+2025-12-22 01:29:49 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 01:29:54 - INFO - Clicking element: ('link text', 'Request a Book')
+2025-12-22 01:30:04 - ERROR - Element not found: ('link text', 'Request a Book'). Error: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xb312d3
+	0xb31314
+	0x91e6dd
+	0x9693a5
+	0x96977b
+	0x9b0382
+	0x98b534
+	0x9adb13
+	0x98b2e6
+	0x95d321
+	0x95e1d4
+	0xd85314
+	0xd808cb
+	0xd9d1aa
+	0xb4b1d8
+	0xb531dd
+	0xb395d8
+	0xb39799
+	0xb23b28
+	0x75b55d49
+	0x770dd5db
+	0x770dd561
+
+2025-12-22 01:30:15 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 01:30:20 - INFO - Clicking element: ('link text', 'About Us')
+2025-12-22 01:34:05 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 01:34:05 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 01:34:17 - INFO - Entering text 'Steve Jobs' into ('id', 'inputbar')
+2025-12-22 01:34:18 - INFO - Entering text 'Python' into ('id', 'inputbar')
+2025-12-22 01:34:18 - INFO - Clicking element: ('id', 'btnTopSearch')
+2025-12-22 01:34:19 - INFO - Attempting login with user: 6383160487
+2025-12-22 01:34:19 - INFO - Entering text '6383160487' into ('id', 'ctl00_phBody_SignIn_txtEmail')
+2025-12-22 01:34:19 - INFO - Entering text '15ma@1456' into ('id', 'ctl00_phBody_SignIn_txtPassword')
+2025-12-22 01:34:20 - INFO - Clicking element: ('id', 'btnTopSearch')
+2025-12-22 01:34:20 - INFO - Clicking element: ('id', 'ctl00_phBody_SignIn_btnLogin')
+2025-12-22 01:34:33 - ERROR - Element not found: ('id', 'ctl00_phBody_SignIn_lblmsg'). Error: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x5512d3
+	0x551314
+	0x33e6dd
+	0x3893a5
+	0x38977b
+	0x3d0382
+	0x3ab534
+	0x3cdb13
+	0x3ab2e6
+	0x37d321
+	0x37e1d4
+	0x7a5314
+	0x7a08cb
+	0x7bd1aa
+	0x56b1d8
+	0x5731dd
+	0x5595d8
+	0x559799
+	0x543b28
+	0x75b55d49
+	0x770dd5db
+	0x770dd561
+
+2025-12-22 01:34:52 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 01:34:53 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 01:34:53 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 01:34:53 - INFO - Entering text 'Wings of Fire' into ('id', 'inputbar')
+2025-12-22 01:35:05 - INFO - Entering text 'XyzAbc123Qwerty' into ('id', 'inputbar')
+2025-12-22 01:35:05 - INFO - Clicking element: ('id', 'btnTopSearch')
+2025-12-22 01:35:06 - INFO - Clicking element: ('id', 'btnTopSearch')
+2025-12-22 01:35:12 - INFO - Clicking element: ('link text', 'Forgot Password?')
+2025-12-22 01:35:22 - ERROR - Element not found: ('link text', 'Forgot Password?'). Error: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x5512d3
+	0x551314
+	0x33e6dd
+	0x3893a5
+	0x38977b
+	0x3d0382
+	0x3ab534
+	0x3cdb13
+	0x3ab2e6
+	0x37d321
+	0x37e1d4
+	0x7a5314
+	0x7a08cb
+	0x7bd1aa
+	0x56b1d8
+	0x5731dd
+	0x5595d8
+	0x559799
+	0x543b28
+	0x75b55d49
+	0x770dd5db
+	0x770dd561
+
+2025-12-22 01:35:26 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 01:35:27 - INFO - Clicking element: ('link text', 'Request a Book')
+2025-12-22 01:35:38 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 01:35:40 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 01:35:43 - ERROR - Element not found: ('link text', 'Request a Book'). Error: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xe912d3
+	0xe91314
+	0xc7e6dd
+	0xcc93a5
+	0xcc977b
+	0xd10382
+	0xceb534
+	0xd0db13
+	0xceb2e6
+	0xcbd321
+	0xcbe1d4
+	0x10e5314
+	0x10e08cb
+	0x10fd1aa
+	0xeab1d8
+	0xeb31dd
+	0xe995d8
+	0xe99799
+	0xe83b28
+	0x75b55d49
+	0x770dd5db
+	0x770dd561
+
+2025-12-22 01:35:49 - INFO - Entering text 'Harry Potter' into ('id', 'inputbar')
+2025-12-22 01:35:51 - INFO - Clicking element: ('id', 'btnTopSearch')
+2025-12-22 01:35:53 - INFO - Clicking element: ('link text', 'Fiction')
+2025-12-22 01:36:04 - INFO - Opening URL: https://www.bookswagon.com/
+2025-12-22 01:36:08 - INFO - Clicking element: ('link text', 'About Us')

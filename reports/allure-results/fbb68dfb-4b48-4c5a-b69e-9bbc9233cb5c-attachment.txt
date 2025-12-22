@@ -1,0 +1,30 @@
+[32mINFO    [0m Bookswagon_Automation:base_page.py:13 Opening URL: https://www.bookswagon.com/login
+[32mINFO    [0m Bookswagon_Automation:login_page.py:21 Attempting login with user: 6383160487
+[32mINFO    [0m Bookswagon_Automation:base_page.py:29 Entering text '6383160487' into ('id', 'ctl00_phBody_SignIn_txtEmail')
+[32mINFO    [0m Bookswagon_Automation:base_page.py:29 Entering text '15ma@1456' into ('id', 'ctl00_phBody_SignIn_txtPassword')
+[32mINFO    [0m Bookswagon_Automation:base_page.py:25 Clicking element: ('id', 'ctl00_phBody_SignIn_btnLogin')
+[31m[1mERROR   [0m Bookswagon_Automation:base_page.py:21 Element not found: ('id', 'ctl00_phBody_SignIn_lblmsg'). Error: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xb312d3
+	0xb31314
+	0x91e6dd
+	0x9693a5
+	0x96977b
+	0x9b0382
+	0x98b534
+	0x9adb13
+	0x98b2e6
+	0x95d321
+	0x95e1d4
+	0xd85314
+	0xd808cb
+	0xd9d1aa
+	0xb4b1d8
+	0xb531dd
+	0xb395d8
+	0xb39799
+	0xb23b28
+	0x75b55d49
+	0x770dd5db
+	0x770dd561

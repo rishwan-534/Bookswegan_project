@@ -1,0 +1,3 @@
+[32mINFO    [0m Bookswagon_Automation:base_page.py:13 Opening URL: https://www.bookswagon.com/
+[32mINFO    [0m Bookswagon_Automation:base_page.py:29 Entering text 'Steve Jobs' into ('id', 'inputbar')
+[32mINFO    [0m Bookswagon_Automation:base_page.py:25 Clicking element: ('id', 'btnTopSearch')

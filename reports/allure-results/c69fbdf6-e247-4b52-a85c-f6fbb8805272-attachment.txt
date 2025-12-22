@@ -1,0 +1,6 @@
+[32mINFO    [0m Bookswagon_Automation:base_page.py:13 Opening URL: https://www.bookswagon.com/login
+[32mINFO    [0m Bookswagon_Automation:login_page.py:20 Attempting login with user: 6383160487
+[32mINFO    [0m Bookswagon_Automation:base_page.py:29 Entering text '6383160487' into ('id', 'ctl00_phBody_SignIn_txtEmail')
+[32mINFO    [0m Bookswagon_Automation:base_page.py:29 Entering text '15ma@1456' into ('id', 'ctl00_phBody_SignIn_txtPassword')
+[32mINFO    [0m Bookswagon_Automation:base_page.py:25 Clicking element: ('id', 'ctl00_phBody_SignIn_btnLogin')
+[32mINFO    [0m Bookswagon_Automation:base_page.py:36 Getting page title: Online BookStore India, Buy Books Online, Buy Book Online India - Bookswagon.com

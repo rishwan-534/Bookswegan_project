@@ -1,0 +1,2 @@
+[32mINFO    [0m Bookswagon_Automation:base_page.py:13 Opening URL: https://www.bookswagon.com/
+[32mINFO    [0m Bookswagon_Automation:base_page.py:25 Clicking element: ('link text', 'Fiction')

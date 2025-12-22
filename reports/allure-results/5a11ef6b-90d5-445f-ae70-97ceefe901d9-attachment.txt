@@ -1,0 +1,27 @@
+[32mINFO    [0m Bookswagon_Automation:base_page.py:13 Opening URL: https://www.bookswagon.com/
+[32mINFO    [0m Bookswagon_Automation:base_page.py:25 Clicking element: ('link text', 'Request a Book')
+[1m[31mERROR   [0m Bookswagon_Automation:base_page.py:21 Element not found: ('link text', 'Request a Book'). Error: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xe912d3
+	0xe91314
+	0xc7e6dd
+	0xcc93a5
+	0xcc977b
+	0xd10382
+	0xceb534
+	0xd0db13
+	0xceb2e6
+	0xcbd321
+	0xcbe1d4
+	0x10e5314
+	0x10e08cb
+	0x10fd1aa
+	0xeab1d8
+	0xeb31dd
+	0xe995d8
+	0xe99799
+	0xe83b28
+	0x75b55d49
+	0x770dd5db
+	0x770dd561
