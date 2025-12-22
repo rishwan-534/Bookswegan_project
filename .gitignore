@@ -1,0 +1,33 @@
+# --- Sensitive Data (CRITICAL) ---
+# Prevents uploading your passwords/credentials
+test_data/login_data.xlsx
+test_data/*.xlsx
+*.csv
+
+# --- Generated Reports & Logs ---
+# These change every run, so we don't want them in Git
+reports/
+logs/
+allure-results/
+allure-report/
+*.log
+*.xml
+
+# --- Python System Files ---
+# Temporary compiled files that Python creates automatically
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# --- Virtual Environment ---
+# Never upload your venv; others should install from requirements.txt
+venv/
+env/
+.venv/
+
+# --- IDE Settings ---
+# Personal settings from PyCharm or VS Code
+.idea/
+.vscode/
+*.swp
