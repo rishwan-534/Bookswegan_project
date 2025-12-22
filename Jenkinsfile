@@ -5,7 +5,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 // Checkout code from Git
-                git 'https://github.com/your-repo/bookswagon-automation.git'
+                git 'https://github.com/rishwan-534/Bookswegan_project.git'
             }
         }
 
