@@ -258,3 +258,15 @@ Symbols not available. Dumping unresolved backtrace:
 2025-12-22 01:35:53 - INFO - Clicking element: ('link text', 'Fiction')
 2025-12-22 01:36:04 - INFO - Opening URL: https://www.bookswagon.com/
 2025-12-22 01:36:08 - INFO - Clicking element: ('link text', 'About Us')
+2025-12-22 11:02:05 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 11:02:06 - INFO - Attempting login with user: 6383160487
+2025-12-22 11:02:06 - INFO - Entering text '6383160487' into ('id', 'ctl00_phBody_SignIn_txtEmail')
+2025-12-22 11:02:35 - INFO - Entering text '15ma@1456' into ('id', 'ctl00_phBody_SignIn_txtPassword')
+2025-12-22 11:02:36 - INFO - Clicking element: ('id', 'ctl00_phBody_SignIn_btnLogin')
+2025-12-22 11:03:05 - INFO - Getting page title: Online BookStore India, Buy Books Online, Buy Book Online India - Bookswagon.com
+2025-12-22 11:04:12 - INFO - Opening URL: https://www.bookswagon.com/login
+2025-12-22 11:04:44 - INFO - Attempting login with user: 6383160487
+2025-12-22 11:04:44 - INFO - Entering text '6383160487' into ('id', 'ctl00_phBody_SignIn_txtEmail')
+2025-12-22 11:04:44 - INFO - Entering text '15ma@1456' into ('id', 'ctl00_phBody_SignIn_txtPassword')
+2025-12-22 11:04:44 - INFO - Clicking element: ('id', 'ctl00_phBody_SignIn_btnLogin')
+2025-12-22 11:05:17 - INFO - Getting page title: Online BookStore India, Buy Books Online, Buy Book Online India - Bookswagon.com
