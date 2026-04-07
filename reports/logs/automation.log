@@ -378,3 +378,362 @@ Symbols not available. Dumping unresolved backtrace:
 	0x770dd5db
 	0x770dd561
 
+2026-04-07 11:19:08 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 11:19:14 - INFO - Entering text 'Harry Potter' into ('id', 'inputbar')
+2026-04-07 11:19:15 - INFO - Clicking element: ('id', 'btnTopSearch')
+2026-04-07 11:19:36 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 11:19:37 - INFO - Entering text 'Python Programming' into ('id', 'inputbar')
+2026-04-07 11:19:41 - INFO - Clicking element: ('id', 'btnTopSearch')
+2026-04-07 11:20:07 - INFO - Opening URL: https://www.bookswagon.com/login
+2026-04-07 11:20:10 - INFO - Attempting login with user: 6383160487
+2026-04-07 11:20:10 - INFO - Entering text '6383160487' into ('id', 'ctl00_phBody_SignIn_txtEmail')
+2026-04-07 11:20:10 - INFO - Entering text '15ma@1456' into ('id', 'ctl00_phBody_SignIn_txtPassword')
+2026-04-07 11:20:11 - INFO - Clicking element: ('id', 'ctl00_phBody_SignIn_btnLogin')
+2026-04-07 11:20:23 - ERROR - Element not found: ('id', 'ctl00_phBody_SignIn_lblmsg'). Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x82cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x82cf24+10c34]
+	chromedriver!(No symbol) [0x612120]
+	chromedriver!(No symbol) [0x65abca]
+	chromedriver!(No symbol) [0x65ae6b]
+	chromedriver!(No symbol) [0x69d0b2]
+	chromedriver!(No symbol) [0x67db54]
+	chromedriver!(No symbol) [0x69a9a5]
+	chromedriver!(No symbol) [0x67d8a6]
+	chromedriver!(No symbol) [0x650229]
+	chromedriver!(No symbol) [0x650fe4]
+	chromedriver!GetHandleVerifier [0xa948b9+2785c9]
+	chromedriver!GetHandleVerifier [0xa8feb5+273bc5]
+	chromedriver!GetHandleVerifier [0xaae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x845cc8+299d8]
+	chromedriver!GetHandleVerifier [0x84d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x8358c8+195d8]
+	chromedriver!GetHandleVerifier [0x835a92+197a2]
+	chromedriver!GetHandleVerifier [0x81ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x771f5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77b9d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77b9d7a1+231]
+
+2026-04-07 11:20:31 - INFO - Opening URL: https://www.bookswagon.com/login
+2026-04-07 11:20:34 - INFO - Clicking element: ('link text', 'Forgot Password?')
+2026-04-07 11:20:44 - ERROR - Element not found: ('link text', 'Forgot Password?'). Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x82cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x82cf24+10c34]
+	chromedriver!(No symbol) [0x612120]
+	chromedriver!(No symbol) [0x65abca]
+	chromedriver!(No symbol) [0x65ae6b]
+	chromedriver!(No symbol) [0x69d0b2]
+	chromedriver!(No symbol) [0x67db54]
+	chromedriver!(No symbol) [0x69a9a5]
+	chromedriver!(No symbol) [0x67d8a6]
+	chromedriver!(No symbol) [0x650229]
+	chromedriver!(No symbol) [0x650fe4]
+	chromedriver!GetHandleVerifier [0xa948b9+2785c9]
+	chromedriver!GetHandleVerifier [0xa8feb5+273bc5]
+	chromedriver!GetHandleVerifier [0xaae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x845cc8+299d8]
+	chromedriver!GetHandleVerifier [0x84d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x8358c8+195d8]
+	chromedriver!GetHandleVerifier [0x835a92+197a2]
+	chromedriver!GetHandleVerifier [0x81ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x771f5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77b9d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77b9d7a1+231]
+
+2026-04-07 11:20:52 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 11:22:11 - INFO - Entering text 'Steve Jobs' into ('id', 'inputbar')
+2026-04-07 11:22:12 - INFO - Clicking element: ('id', 'btnTopSearch')
+2026-04-07 11:22:37 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 11:23:27 - INFO - Entering text 'XyzAbc123Qwerty' into ('id', 'inputbar')
+2026-04-07 11:23:27 - INFO - Clicking element: ('id', 'btnTopSearch')
+2026-04-07 11:23:40 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 11:24:24 - INFO - Entering text 'Python' into ('id', 'inputbar')
+2026-04-07 11:24:25 - INFO - Clicking element: ('id', 'btnTopSearch')
+2026-04-07 11:24:47 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 11:24:48 - INFO - Entering text 'Wings of Fire' into ('id', 'inputbar')
+2026-04-07 11:25:23 - INFO - Clicking element: ('id', 'btnTopSearch')
+2026-04-07 11:25:46 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 11:26:33 - INFO - Entering text 'Harry Potter' into ('id', 'inputbar')
+2026-04-07 11:26:34 - INFO - Clicking element: ('id', 'btnTopSearch')
+2026-04-07 11:27:00 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 11:27:45 - INFO - Clicking element: ('link text', 'Fiction')
+2026-04-07 11:28:24 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 11:29:16 - INFO - Clicking element: ('link text', 'Request a Book')
+2026-04-07 11:29:26 - ERROR - Element not found: ('link text', 'Request a Book'). Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x82cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x82cf24+10c34]
+	chromedriver!(No symbol) [0x612120]
+	chromedriver!(No symbol) [0x65abca]
+	chromedriver!(No symbol) [0x65ae6b]
+	chromedriver!(No symbol) [0x69d0b2]
+	chromedriver!(No symbol) [0x67db54]
+	chromedriver!(No symbol) [0x69a9a5]
+	chromedriver!(No symbol) [0x67d8a6]
+	chromedriver!(No symbol) [0x650229]
+	chromedriver!(No symbol) [0x650fe4]
+	chromedriver!GetHandleVerifier [0xa948b9+2785c9]
+	chromedriver!GetHandleVerifier [0xa8feb5+273bc5]
+	chromedriver!GetHandleVerifier [0xaae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x845cc8+299d8]
+	chromedriver!GetHandleVerifier [0x84d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x8358c8+195d8]
+	chromedriver!GetHandleVerifier [0x835a92+197a2]
+	chromedriver!GetHandleVerifier [0x81ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x771f5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77b9d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77b9d7a1+231]
+
+2026-04-07 11:29:35 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 11:30:17 - INFO - Clicking element: ('link text', 'About Us')
+2026-04-07 11:30:28 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 11:30:53 - INFO - Entering text 'Wings of Fire' into ('id', 'inputbar')
+2026-04-07 11:30:53 - INFO - Clicking element: ('id', 'btnTopSearch')
+2026-04-07 11:31:41 - INFO - Opening URL: https://www.bookswagon.com/login
+2026-04-07 11:31:52 - INFO - Getting page title: Online BookStore India, Buy Books Online, Buy Book Online India - Bookswagon.com
+2026-04-07 14:26:11 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 14:26:18 - INFO - Entering text 'Harry Potter' into [('id', 'inputbar'), ('css selector', "input[placeholder*='Search']"), ('css selector', "input[type='text'][name*='search']")]
+2026-04-07 14:26:21 - INFO - Clicking element: [('id', 'btnTopSearch'), ('css selector', "input[type='submit'][value*='Search']"), ('css selector', "button[title*='Search']")]
+2026-04-07 14:26:57 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 14:27:02 - INFO - Entering text 'Python Programming' into [('id', 'inputbar'), ('css selector', "input[placeholder*='Search']"), ('css selector', "input[type='text'][name*='search']")]
+2026-04-07 14:27:03 - INFO - Clicking element: [('id', 'btnTopSearch'), ('css selector', "input[type='submit'][value*='Search']"), ('css selector', "button[title*='Search']")]
+2026-04-07 14:27:34 - INFO - Opening URL: https://www.bookswagon.com/login
+2026-04-07 14:27:39 - INFO - Attempting login with user: 6383160487
+2026-04-07 14:27:39 - INFO - Entering text '6383160487' into [('id', 'ctl00_phBody_SignIn_txtEmail'), ('css selector', "input[id*='SignIn_txtEmail']"), ('css selector', "input[type='text'][placeholder*='Email']"), ('css selector', "input[type='text'][placeholder*='Mobile']")]
+2026-04-07 14:27:39 - INFO - Entering text '15ma@1456' into [('id', 'ctl00_phBody_SignIn_txtPassword'), ('css selector', "input[id*='SignIn_txtPassword']"), ('css selector', "input[type='password']")]
+2026-04-07 14:27:40 - INFO - Clicking element: [('id', 'ctl00_phBody_SignIn_btnLogin'), ('css selector', "input[id*='SignIn_btnLogin']"), ('xpath', "//input[((@type='submit') or (@type='button')) and contains(translate(@value,'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'),'login')]"), ('xpath', "//button[contains(translate(normalize-space(),'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'),'login')]")]
+2026-04-07 14:28:21 - INFO - Opening URL: https://www.bookswagon.com/login
+2026-04-07 14:28:26 - INFO - Clicking element: [('xpath', "//a[contains(@href,'passwordrecovery') or contains(@href,'forgotpassword')]"), ('xpath', "//a[contains(translate(normalize-space(),'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'),'forgot password')]")]
+2026-04-07 14:29:06 - ERROR - Element not found: [('xpath', "//a[contains(@href,'passwordrecovery') or contains(@href,'forgotpassword')]"), ('xpath', "//a[contains(translate(normalize-space(),'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'),'forgot password')]")]. Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x116cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x116cf24+10c34]
+	chromedriver!(No symbol) [0xf52120]
+	chromedriver!(No symbol) [0xf9abca]
+	chromedriver!(No symbol) [0xf9ae6b]
+	chromedriver!(No symbol) [0xfdd0b2]
+	chromedriver!(No symbol) [0xfbdb54]
+	chromedriver!(No symbol) [0xfda9a5]
+	chromedriver!(No symbol) [0xfbd8a6]
+	chromedriver!(No symbol) [0xf90229]
+	chromedriver!(No symbol) [0xf90fe4]
+	chromedriver!GetHandleVerifier [0x13d48b9+2785c9]
+	chromedriver!GetHandleVerifier [0x13cfeb5+273bc5]
+	chromedriver!GetHandleVerifier [0x13ee06b+291d7b]
+	chromedriver!GetHandleVerifier [0x1185cc8+299d8]
+	chromedriver!GetHandleVerifier [0x118d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x11758c8+195d8]
+	chromedriver!GetHandleVerifier [0x1175a92+197a2]
+	chromedriver!GetHandleVerifier [0x115ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x771f5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77b9d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77b9d7a1+231]
+
+2026-04-07 14:29:06 - ERROR - Clickable element not found: [('xpath', "//a[contains(@href,'passwordrecovery') or contains(@href,'forgotpassword')]"), ('xpath', "//a[contains(translate(normalize-space(),'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'),'forgot password')]")]. Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x116cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x116cf24+10c34]
+	chromedriver!(No symbol) [0xf52120]
+	chromedriver!(No symbol) [0xf9abca]
+	chromedriver!(No symbol) [0xf9ae6b]
+	chromedriver!(No symbol) [0xfdd0b2]
+	chromedriver!(No symbol) [0xfbdb54]
+	chromedriver!(No symbol) [0xfda9a5]
+	chromedriver!(No symbol) [0xfbd8a6]
+	chromedriver!(No symbol) [0xf90229]
+	chromedriver!(No symbol) [0xf90fe4]
+	chromedriver!GetHandleVerifier [0x13d48b9+2785c9]
+	chromedriver!GetHandleVerifier [0x13cfeb5+273bc5]
+	chromedriver!GetHandleVerifier [0x13ee06b+291d7b]
+	chromedriver!GetHandleVerifier [0x1185cc8+299d8]
+	chromedriver!GetHandleVerifier [0x118d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x11758c8+195d8]
+	chromedriver!GetHandleVerifier [0x1175a92+197a2]
+	chromedriver!GetHandleVerifier [0x115ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x771f5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77b9d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77b9d7a1+231]
+
+2026-04-07 14:29:15 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 14:29:27 - INFO - Entering text 'Steve Jobs' into [('id', 'inputbar'), ('css selector', "input[placeholder*='Search']"), ('css selector', "input[type='text'][name*='search']")]
+2026-04-07 14:29:28 - INFO - Clicking element: [('id', 'btnTopSearch'), ('css selector', "input[type='submit'][value*='Search']"), ('css selector', "button[title*='Search']")]
+2026-04-07 14:30:07 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 14:30:13 - INFO - Entering text 'XyzAbc123Qwerty' into [('id', 'inputbar'), ('css selector', "input[placeholder*='Search']"), ('css selector', "input[type='text'][name*='search']")]
+2026-04-07 14:30:13 - INFO - Clicking element: [('id', 'btnTopSearch'), ('css selector', "input[type='submit'][value*='Search']"), ('css selector', "button[title*='Search']")]
+2026-04-07 14:30:24 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 14:30:35 - INFO - Entering text 'Python' into [('id', 'inputbar'), ('css selector', "input[placeholder*='Search']"), ('css selector', "input[type='text'][name*='search']")]
+2026-04-07 14:30:35 - INFO - Clicking element: [('id', 'btnTopSearch'), ('css selector', "input[type='submit'][value*='Search']"), ('css selector', "button[title*='Search']")]
+2026-04-07 14:30:56 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 14:31:03 - INFO - Entering text 'Wings of Fire' into [('id', 'inputbar'), ('css selector', "input[placeholder*='Search']"), ('css selector', "input[type='text'][name*='search']")]
+2026-04-07 14:31:03 - INFO - Clicking element: [('id', 'btnTopSearch'), ('css selector', "input[type='submit'][value*='Search']"), ('css selector', "button[title*='Search']")]
+2026-04-07 14:31:57 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 14:32:10 - INFO - Entering text 'Harry Potter' into [('id', 'inputbar'), ('css selector', "input[placeholder*='Search']"), ('css selector', "input[type='text'][name*='search']")]
+2026-04-07 14:32:10 - INFO - Clicking element: [('id', 'btnTopSearch'), ('css selector', "input[type='submit'][value*='Search']"), ('css selector', "button[title*='Search']")]
+2026-04-07 14:32:44 - INFO - Clicking element: [('xpath', "//input[@value='Buy Now']"), ('xpath', "//button[normalize-space()='Buy Now']"), ('xpath', "//*[self::button or self::input][contains(translate(normalize-space(),'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'),'buy now')]")]
+2026-04-07 14:33:44 - ERROR - Element not found: [('xpath', "//input[@value='Buy Now']"), ('xpath', "//button[normalize-space()='Buy Now']"), ('xpath', "//*[self::button or self::input][contains(translate(normalize-space(),'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'),'buy now')]")]. Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x116cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x116cf24+10c34]
+	chromedriver!(No symbol) [0xf52120]
+	chromedriver!(No symbol) [0xf9abca]
+	chromedriver!(No symbol) [0xf9ae6b]
+	chromedriver!(No symbol) [0xfdd0b2]
+	chromedriver!(No symbol) [0xfbdb54]
+	chromedriver!(No symbol) [0xfda9a5]
+	chromedriver!(No symbol) [0xfbd8a6]
+	chromedriver!(No symbol) [0xf90229]
+	chromedriver!(No symbol) [0xf90fe4]
+	chromedriver!GetHandleVerifier [0x13d48b9+2785c9]
+	chromedriver!GetHandleVerifier [0x13cfeb5+273bc5]
+	chromedriver!GetHandleVerifier [0x13ee06b+291d7b]
+	chromedriver!GetHandleVerifier [0x1185cc8+299d8]
+	chromedriver!GetHandleVerifier [0x118d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x11758c8+195d8]
+	chromedriver!GetHandleVerifier [0x1175a92+197a2]
+	chromedriver!GetHandleVerifier [0x115ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x771f5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77b9d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77b9d7a1+231]
+
+2026-04-07 14:33:44 - ERROR - Clickable element not found: [('xpath', "//input[@value='Buy Now']"), ('xpath', "//button[normalize-space()='Buy Now']"), ('xpath', "//*[self::button or self::input][contains(translate(normalize-space(),'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'),'buy now')]")]. Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x116cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x116cf24+10c34]
+	chromedriver!(No symbol) [0xf52120]
+	chromedriver!(No symbol) [0xf9abca]
+	chromedriver!(No symbol) [0xf9ae6b]
+	chromedriver!(No symbol) [0xfdd0b2]
+	chromedriver!(No symbol) [0xfbdb54]
+	chromedriver!(No symbol) [0xfda9a5]
+	chromedriver!(No symbol) [0xfbd8a6]
+	chromedriver!(No symbol) [0xf90229]
+	chromedriver!(No symbol) [0xf90fe4]
+	chromedriver!GetHandleVerifier [0x13d48b9+2785c9]
+	chromedriver!GetHandleVerifier [0x13cfeb5+273bc5]
+	chromedriver!GetHandleVerifier [0x13ee06b+291d7b]
+	chromedriver!GetHandleVerifier [0x1185cc8+299d8]
+	chromedriver!GetHandleVerifier [0x118d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x11758c8+195d8]
+	chromedriver!GetHandleVerifier [0x1175a92+197a2]
+	chromedriver!GetHandleVerifier [0x115ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x771f5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77b9d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77b9d7a1+231]
+
+2026-04-07 14:33:52 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 14:33:59 - INFO - Clicking element: [('link text', 'Fiction'), ('xpath', "//a[contains(@href,'fiction') and normalize-space()='Fiction']")]
+2026-04-07 14:34:14 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 14:34:43 - INFO - Clicking element: [('xpath', "//a[contains(@href,'requestbook')]"), ('xpath', "//a[contains(translate(normalize-space(),'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'),'request a book')]")]
+2026-04-07 14:35:23 - ERROR - Element not found: [('xpath', "//a[contains(@href,'requestbook')]"), ('xpath', "//a[contains(translate(normalize-space(),'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'),'request a book')]")]. Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x116cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x116cf24+10c34]
+	chromedriver!(No symbol) [0xf52120]
+	chromedriver!(No symbol) [0xf9abca]
+	chromedriver!(No symbol) [0xf9ae6b]
+	chromedriver!(No symbol) [0xfdd0b2]
+	chromedriver!(No symbol) [0xfbdb54]
+	chromedriver!(No symbol) [0xfda9a5]
+	chromedriver!(No symbol) [0xfbd8a6]
+	chromedriver!(No symbol) [0xf90229]
+	chromedriver!(No symbol) [0xf90fe4]
+	chromedriver!GetHandleVerifier [0x13d48b9+2785c9]
+	chromedriver!GetHandleVerifier [0x13cfeb5+273bc5]
+	chromedriver!GetHandleVerifier [0x13ee06b+291d7b]
+	chromedriver!GetHandleVerifier [0x1185cc8+299d8]
+	chromedriver!GetHandleVerifier [0x118d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x11758c8+195d8]
+	chromedriver!GetHandleVerifier [0x1175a92+197a2]
+	chromedriver!GetHandleVerifier [0x115ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x771f5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77b9d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77b9d7a1+231]
+
+2026-04-07 14:35:23 - ERROR - Clickable element not found: [('xpath', "//a[contains(@href,'requestbook')]"), ('xpath', "//a[contains(translate(normalize-space(),'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'),'request a book')]")]. Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x116cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x116cf24+10c34]
+	chromedriver!(No symbol) [0xf52120]
+	chromedriver!(No symbol) [0xf9abca]
+	chromedriver!(No symbol) [0xf9ae6b]
+	chromedriver!(No symbol) [0xfdd0b2]
+	chromedriver!(No symbol) [0xfbdb54]
+	chromedriver!(No symbol) [0xfda9a5]
+	chromedriver!(No symbol) [0xfbd8a6]
+	chromedriver!(No symbol) [0xf90229]
+	chromedriver!(No symbol) [0xf90fe4]
+	chromedriver!GetHandleVerifier [0x13d48b9+2785c9]
+	chromedriver!GetHandleVerifier [0x13cfeb5+273bc5]
+	chromedriver!GetHandleVerifier [0x13ee06b+291d7b]
+	chromedriver!GetHandleVerifier [0x1185cc8+299d8]
+	chromedriver!GetHandleVerifier [0x118d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x11758c8+195d8]
+	chromedriver!GetHandleVerifier [0x1175a92+197a2]
+	chromedriver!GetHandleVerifier [0x115ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x771f5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77b9d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77b9d7a1+231]
+
+2026-04-07 14:35:32 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 14:36:18 - INFO - Clicking element: [('xpath', "//a[contains(@href,'aboutus')]"), ('xpath', "//a[contains(translate(normalize-space(),'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'),'about us')]")]
+2026-04-07 14:36:58 - ERROR - Element not found: [('xpath', "//a[contains(@href,'aboutus')]"), ('xpath', "//a[contains(translate(normalize-space(),'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'),'about us')]")]. Error: Message: 
+
+2026-04-07 14:36:58 - ERROR - Clickable element not found: [('xpath', "//a[contains(@href,'aboutus')]"), ('xpath', "//a[contains(translate(normalize-space(),'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'),'about us')]")]. Error: Message: 
+
+2026-04-07 14:37:06 - INFO - Opening URL: https://www.bookswagon.com/
+2026-04-07 14:37:18 - INFO - Entering text 'Wings of Fire' into [('id', 'inputbar'), ('css selector', "input[placeholder*='Search']"), ('css selector', "input[type='text'][name*='search']")]
+2026-04-07 14:37:18 - INFO - Clicking element: [('id', 'btnTopSearch'), ('css selector', "input[type='submit'][value*='Search']"), ('css selector', "button[title*='Search']")]
+2026-04-07 14:37:44 - INFO - Clicking element: [('xpath', "//input[@value='Buy Now']"), ('xpath', "//button[normalize-space()='Buy Now']"), ('xpath', "//*[self::button or self::input][contains(translate(normalize-space(),'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'),'buy now')]")]
+2026-04-07 14:38:44 - ERROR - Element not found: [('xpath', "//input[@value='Buy Now']"), ('xpath', "//button[normalize-space()='Buy Now']"), ('xpath', "//*[self::button or self::input][contains(translate(normalize-space(),'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'),'buy now')]")]. Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x116cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x116cf24+10c34]
+	chromedriver!(No symbol) [0xf52120]
+	chromedriver!(No symbol) [0xf9abca]
+	chromedriver!(No symbol) [0xf9ae6b]
+	chromedriver!(No symbol) [0xfdd0b2]
+	chromedriver!(No symbol) [0xfbdb54]
+	chromedriver!(No symbol) [0xfda9a5]
+	chromedriver!(No symbol) [0xfbd8a6]
+	chromedriver!(No symbol) [0xf90229]
+	chromedriver!(No symbol) [0xf90fe4]
+	chromedriver!GetHandleVerifier [0x13d48b9+2785c9]
+	chromedriver!GetHandleVerifier [0x13cfeb5+273bc5]
+	chromedriver!GetHandleVerifier [0x13ee06b+291d7b]
+	chromedriver!GetHandleVerifier [0x1185cc8+299d8]
+	chromedriver!GetHandleVerifier [0x118d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x11758c8+195d8]
+	chromedriver!GetHandleVerifier [0x1175a92+197a2]
+	chromedriver!GetHandleVerifier [0x115ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x771f5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77b9d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77b9d7a1+231]
+
+2026-04-07 14:38:44 - ERROR - Clickable element not found: [('xpath', "//input[@value='Buy Now']"), ('xpath', "//button[normalize-space()='Buy Now']"), ('xpath', "//*[self::button or self::input][contains(translate(normalize-space(),'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'),'buy now')]")]. Error: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x116cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x116cf24+10c34]
+	chromedriver!(No symbol) [0xf52120]
+	chromedriver!(No symbol) [0xf9abca]
+	chromedriver!(No symbol) [0xf9ae6b]
+	chromedriver!(No symbol) [0xfdd0b2]
+	chromedriver!(No symbol) [0xfbdb54]
+	chromedriver!(No symbol) [0xfda9a5]
+	chromedriver!(No symbol) [0xfbd8a6]
+	chromedriver!(No symbol) [0xf90229]
+	chromedriver!(No symbol) [0xf90fe4]
+	chromedriver!GetHandleVerifier [0x13d48b9+2785c9]
+	chromedriver!GetHandleVerifier [0x13cfeb5+273bc5]
+	chromedriver!GetHandleVerifier [0x13ee06b+291d7b]
+	chromedriver!GetHandleVerifier [0x1185cc8+299d8]
+	chromedriver!GetHandleVerifier [0x118d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x11758c8+195d8]
+	chromedriver!GetHandleVerifier [0x1175a92+197a2]
+	chromedriver!GetHandleVerifier [0x115ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x771f5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77b9d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77b9d7a1+231]
+
+2026-04-07 14:38:52 - INFO - Opening URL: https://www.bookswagon.com/login
+2026-04-07 14:38:57 - INFO - Getting page title: Online BookStore India, Buy Books Online, Buy Book Online India - Bookswagon.com
